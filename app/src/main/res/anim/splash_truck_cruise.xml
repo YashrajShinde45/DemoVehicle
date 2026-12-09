@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromXDelta="-56dp"
+    android:toXDelta="216dp"
+    android:duration="3200"
+    android:repeatCount="infinite"
+    android:interpolator="@android:interpolator/accelerate_decelerate" />

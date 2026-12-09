@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_background"
+    android:clipChildren="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="48dp">
+
+        <!-- Top badge -->
+
+        <!-- Center content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="@dimen/splash_page_margin"
+            android:paddingEnd="@dimen/splash_page_margin">
+
+            <!-- ASRDC logo -->
+
+            <!-- Recovery vehicle animation -->
+
+            <ImageView
+                android:id="@+id/asrdcLogo"
+                android:layout_width="280dp"
+                android:layout_height="100dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="ASRDC"
+                android:scaleType="fitCenter"
+                android:src="@drawable/asrdc_logo" />
+
+            <FrameLayout
+                android:id="@+id/vehicleStage"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="32dp"
+                android:clipChildren="true"
+                android:contentDescription="Animated recovery vehicle">
+
+                <!-- Road line -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1.5dp"
+                    android:layout_gravity="bottom"
+                    android:layout_marginBottom="16dp"
+                    android:background="#59FFFFFF" />
+
+                <!-- Moving road dashes -->
+                <LinearLayout
+                    android:id="@+id/roadDashes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="3dp"
+                    android:layout_gravity="bottom"
+                    android:layout_marginBottom="11dp"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#80FFFFFF" />
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="1.5dp"
+                        android:background="#80FFFFFF" />
+                </LinearLayout>
+
+                <!-- Vehicle -->
+                <ImageView
+                    android:id="@+id/recoveryVehicle"
+                    android:layout_width="90dp"
+                    android:layout_height="56dp"
+                    android:layout_gravity="start|center_vertical"
+                    android:contentDescription="@null"
+                    android:src="@drawable/splash_animated_vehicle" />
+
+            </FrameLayout>
+
+            <!-- Loading bar and status -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:background="@drawable/splash_progress_track"
+                    android:clipToOutline="true">
+
+                    <View
+                        android:id="@+id/progressSweep"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/splash_progress_sweep" />
+
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/splash_status_background"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:text="Initializing recovery system..."
+                    android:textColor="@color/brand_white"
+                    android:textSize="12sp"
+                    android:fontFamily="sans"
+                    android:letterSpacing="0.04" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Bottom footer -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="@dimen/splash_page_margin"
+            android:paddingEnd="@dimen/splash_page_margin"
+            android:paddingTop="32dp"
+            android:paddingBottom="48dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ASRDC RECOVERY AGENCY"
+                android:textColor="@color/brand_white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.16"
+                android:fontFamily="sans"
+                android:textAllCaps="true" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Vehicle Recovery System"
+                android:textColor="@color/brand_white"
+                android:textSize="14sp"
+                android:fontFamily="sans" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

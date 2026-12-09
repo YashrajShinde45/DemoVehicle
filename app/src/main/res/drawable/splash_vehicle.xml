@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="90dp"
+    android:height="56dp"
+    android:viewportWidth="90"
+    android:viewportHeight="56">
+
+    <!-- Vehicle body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5,36.5 L5,31.5 C5,29.8 6.2,28.8 8.5,28.4 L15.5,27.2 L23.5,20.5 C25.5,18.8 28,18 31.5,18 L43.5,18 C47,18 49.8,19.2 52.5,22 L57.5,27.2 L62.5,28.4 C64.8,29 66,30.4 66,32.5 L66,36.5 C66,37.5 65.2,38 64,38 L7,38 C5.8,38 5,37.5 5,36.5 Z" />
+
+    <!-- Rear window -->
+    <path
+        android:fillColor="#FFE05D15"
+        android:pathData="M25.5,21.2 L32,20.5 L35.5,20.5 L35.5,27 L19.5,27 Z" />
+
+    <!-- Front window -->
+    <path
+        android:fillColor="#FFE05D15"
+        android:pathData="M38,20.5 L43,20.5 C46,20.5 48,21.4 50.2,23.6 L53.5,27 L38,27 Z" />
+
+    <!-- Front extension / Headlight beam -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M66,30.5 L78,28.5 L78,35.5 L66,34 Z" />
+
+    <!-- Rear wheel group -->
+    <group
+        android:name="rear_wheel"
+        android:pivotX="17.5"
+        android:pivotY="38.5">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M17.5,34 A5,5 0,1 0,17.51 34 Z" />
+        <path
+            android:fillColor="#FFE05D15"
+            android:pathData="M17.5,36.8 A2.2,2.2 0,1 0,17.51 36.8 Z" />
+        <path
+            android:strokeColor="#80FFFFFF"
+            android:strokeWidth="1"
+            android:pathData="M17.5,35 L17.5,43" />
+    </group>
+
+    <!-- Front wheel group -->
+    <group
+        android:name="front_wheel"
+        android:pivotX="53.5"
+        android:pivotY="38.5">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M53.5,34 A5,5 0,1 0,53.51 34 Z" />
+        <path
+            android:fillColor="#FFE05D15"
+            android:pathData="M53.5,36.8 A2.2,2.2 0,1 0,53.51 36.8 Z" />
+        <path
+            android:strokeColor="#80FFFFFF"
+            android:strokeWidth="1"
+            android:pathData="M53.5,35 L53.5,43" />
+    </group>
+
+</vector>

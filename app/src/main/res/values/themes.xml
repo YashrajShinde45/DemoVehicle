@@ -1,9 +1,15 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
     <!-- Base application theme. -->
     <style name="Base.Theme.DemoForASRDC" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
     <style name="Theme.DemoForASRDC" parent="Base.Theme.DemoForASRDC" />
+
+    <style name="Theme.DemoForASRDC.Splash" parent="Theme.DemoForASRDC">
+        <item name="android:windowBackground">@color/brand_orange</item>
+        <item name="android:statusBarColor">@color/brand_orange</item>
+        <item name="android:navigationBarColor">@color/brand_orange</item>
+    </style>
 </resources>

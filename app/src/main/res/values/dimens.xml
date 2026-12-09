@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="splash_page_margin">24dp</dimen>
+
+    <dimen name="splash_gutter_xs">4dp</dimen>
+    <dimen name="splash_gutter_sm">8dp</dimen>
+    <dimen name="splash_gutter_md">16dp</dimen>
+    <dimen name="splash_gutter_lg">24dp</dimen>
+    <dimen name="splash_gutter_xl">32dp</dimen>
+
+    <dimen name="splash_section_spacing">48dp</dimen>
+</resources>
