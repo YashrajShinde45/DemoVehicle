@@ -36,9 +36,9 @@ public class SplashActivity extends AppCompatActivity {
         // Start splash screen animations
         SplashAnimationHelper.start(this);
 
-        // Navigate to MainActivity after splash duration
+        // Navigate to LoginActivity after splash duration
         navigateRunnable = () -> {
-            Intent intent = new Intent(SplashActivity.this, MainActivity.class);
+            Intent intent = new Intent(SplashActivity.this, LoginActivity.class);
             startActivity(intent);
             overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
             finish();

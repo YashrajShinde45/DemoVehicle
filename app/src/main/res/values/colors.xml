@@ -9,4 +9,14 @@
     <color name="brand_white">#FFFFFF</color>
     <color name="light_primary">#A23A00</color>
     <color name="road_marking">#80FFFFFF</color>
+
+    <color name="primary">#A23A00</color>
+    <color name="primary_container">#CA4B02</color>
+    <color name="background">#FFF8F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_low">#FFF1EC</color>
+    <color name="surface_container">#FFE9E2</color>
+    <color name="text_primary">#251914</color>
+    <color name="text_secondary">#594138</color>
+    <color name="outline">#E1BFB3</color>
 </resources>
