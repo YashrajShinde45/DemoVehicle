@@ -36,9 +36,15 @@ public class SplashActivity extends AppCompatActivity {
         // Start splash screen animations
         SplashAnimationHelper.start(this);
 
-        // Navigate to LoginActivity after splash duration
+        // Check login session after splash duration and navigate
         navigateRunnable = () -> {
-            Intent intent = new Intent(SplashActivity.this, LoginActivity.class);
+            DatabaseHelper db = new DatabaseHelper(SplashActivity.this);
+            Intent intent;
+            if (db.isLoggedIn()) {
+                intent = new Intent(SplashActivity.this, DashboardActivity.class);
+            } else {
+                intent = new Intent(SplashActivity.this, LoginActivity.class);
+            }
             startActivity(intent);
             overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
             finish();

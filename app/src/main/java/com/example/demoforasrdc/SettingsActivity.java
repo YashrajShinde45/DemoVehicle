@@ -1,7 +1,9 @@
 package com.example.demoforasrdc;
 
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -33,6 +35,20 @@ public class SettingsActivity extends AppCompatActivity {
         setupSwitch(R.id.switchScrollTop, "scrollTop", true);
         setupSwitch(R.id.switchGroupedDetails, "groupedDetails", true);
         setupSwitch(R.id.switchDetailsNotifications, "detailsNotifications", true);
+
+        // Logout button
+        Button btnLogout = findViewById(R.id.btnLogout);
+        if (btnLogout != null) {
+            btnLogout.setOnClickListener(v -> {
+                DatabaseHelper db = new DatabaseHelper(SettingsActivity.this);
+                db.logout();
+
+                Intent intent = new Intent(SettingsActivity.this, LoginActivity.class);
+                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                startActivity(intent);
+                finish();
+            });
+        }
     }
 
     // Load saved value and save changes

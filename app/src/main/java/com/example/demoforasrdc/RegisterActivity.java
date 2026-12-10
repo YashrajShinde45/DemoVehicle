@@ -20,11 +20,14 @@ public class RegisterActivity extends AppCompatActivity {
     TextView tvMobileCounter;
 
     Button btnRegister, btnSignIn;
+    DatabaseHelper db;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_register);
+
+        db = new DatabaseHelper(this);
 
         // Connect XML views
         etFullName = findViewById(R.id.etFullName);
@@ -56,7 +59,7 @@ public class RegisterActivity extends AppCompatActivity {
             });
         }
 
-        // Register button with input validation
+        // Register button with input validation and SQLite check
         btnRegister.setOnClickListener(v -> {
             String fullName = etFullName != null ? etFullName.getText().toString().trim() : "";
             String mobile = etMobile != null ? etMobile.getText().toString().trim() : "";
@@ -87,15 +90,23 @@ public class RegisterActivity extends AppCompatActivity {
                 return;
             }
 
-            Toast.makeText(
-                    this,
-                    "Registration successful",
-                    Toast.LENGTH_SHORT
-            ).show();
+            // Check if mobile number is already registered in SQLite
+            if (db.checkMobile(mobile)) {
+                if (etMobile != null) etMobile.setError("Mobile number already registered");
+                Toast.makeText(this, "Mobile number already registered. Please log in.", Toast.LENGTH_SHORT).show();
+                return;
+            }
 
-            Intent intent = new Intent(RegisterActivity.this, DashboardActivity.class);
-            startActivity(intent);
-            finish();
+            // Register user in SQLite database
+            long userId = db.registerUser(fullName, mobile);
+            if (userId != -1) {
+                Toast.makeText(this, "Registration successful! Please log in.", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(RegisterActivity.this, LoginActivity.class);
+                startActivity(intent);
+                finish();
+            } else {
+                Toast.makeText(this, "Registration failed. Please try again.", Toast.LENGTH_SHORT).show();
+            }
         });
 
         // Sign in button
