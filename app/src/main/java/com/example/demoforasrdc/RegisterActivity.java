@@ -74,11 +74,22 @@ public class RegisterActivity extends AppCompatActivity {
 
         // Register button
         btnRegister.setOnClickListener(v -> {
-            Toast.makeText(
-                    this,
-                    "Registration functionality will be implemented next",
-                    Toast.LENGTH_SHORT
-            ).show();
+            String mobile = etMobile.getText().toString().trim();
+            if (mobile.isEmpty()) {
+                etMobile.setError("Enter mobile number");
+            } else if (mobile.length() != 10) {
+                etMobile.setError("Enter valid 10 digit number");
+            } else {
+                Toast.makeText(
+                        this,
+                        "Registration successful",
+                        Toast.LENGTH_SHORT
+                ).show();
+
+                Intent intent = new Intent(RegisterActivity.this, DashboardActivity.class);
+                startActivity(intent);
+                finish();
+            }
         });
 
         // Sign in button
