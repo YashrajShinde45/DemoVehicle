@@ -2,7 +2,16 @@
 <resources>
     <!-- Base application theme. -->
     <style name="Base.Theme.DemoForASRDC" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
+        <!-- Brand Theme Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_orange</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+
+        <!-- Status Bar & Navigation Bar Colors -->
+        <item name="android:statusBarColor">@color/brand_orange</item>
+        <item name="android:navigationBarColor">@color/brand_orange</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <style name="Theme.DemoForASRDC" parent="Base.Theme.DemoForASRDC" />
@@ -11,5 +20,6 @@
         <item name="android:windowBackground">@color/brand_orange</item>
         <item name="android:statusBarColor">@color/brand_orange</item>
         <item name="android:navigationBarColor">@color/brand_orange</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 </resources>

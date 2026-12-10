@@ -1,5 +1,6 @@
 package com.example.demoforasrdc;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -72,8 +73,8 @@ public class LoginActivity extends AppCompatActivity {
 
         // Register button
         btnRegister.setOnClickListener(v -> {
-            Toast.makeText(this, "Registration screen coming soon",
-                    Toast.LENGTH_SHORT).show();
+            Intent intent = new Intent(LoginActivity.this, RegisterActivity.class);
+            startActivity(intent);
         });
 
         // Move account button
