@@ -19,6 +19,8 @@
     <color name="light_background">#FFF8F6</color>
     <color name="surface">#FFFFFF</color>
     <color name="light_surface">#FFF8F6</color>
+    <color name="light_surface_container">#FFE9E2</color>
+    <color name="light_surface_lowest">#FFFFFF</color>
     <color name="surface_lowest">#FFFFFF</color>
     <color name="surface_low">#FFF1EC</color>
     <color name="surface_container">#FFE9E2</color>

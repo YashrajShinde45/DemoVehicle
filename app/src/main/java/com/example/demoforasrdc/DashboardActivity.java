@@ -1,5 +1,6 @@
 package com.example.demoforasrdc;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.InputFilter;
 import android.widget.EditText;
@@ -60,11 +61,8 @@ public class DashboardActivity extends AppCompatActivity {
         // Settings button
         if (btnSettings != null) {
             btnSettings.setOnClickListener(v -> {
-                Toast.makeText(
-                        this,
-                        "Settings clicked",
-                        Toast.LENGTH_SHORT
-                ).show();
+                Intent intent = new Intent(DashboardActivity.this, SettingsActivity.class);
+                startActivity(intent);
             });
         }
     }

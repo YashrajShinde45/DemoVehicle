@@ -185,13 +185,12 @@
                             android:paddingStart="16dp"
                             android:paddingEnd="16dp">
 
-                            <TextView
-                                android:layout_width="28dp"
-                                android:layout_height="wrap_content"
-                                android:gravity="center"
-                                android:text="☎"
-                                android:textColor="@color/primary"
-                                android:textSize="20sp" />
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:contentDescription="Mobile Icon"
+                                android:src="@drawable/ic_call"
+                                app:tint="@color/brand_orange" />
 
                             <EditText
                                 android:id="@+id/etMobile"
@@ -306,13 +305,12 @@
                             android:paddingStart="16dp"
                             android:paddingEnd="16dp">
 
-                            <TextView
-                                android:layout_width="28dp"
-                                android:layout_height="wrap_content"
-                                android:gravity="center"
-                                android:text="⌖"
-                                android:textColor="@color/primary"
-                                android:textSize="22sp" />
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:contentDescription="Location Icon"
+                                android:src="@drawable/ic_location"
+                                app:tint="@color/brand_orange" />
 
                             <EditText
                                 android:id="@+id/etCity"
@@ -504,18 +502,18 @@
                         android:gravity="top"
                         android:orientation="horizontal">
 
-                        <TextView
-                            android:layout_width="28dp"
-                            android:layout_height="wrap_content"
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
                             android:layout_marginTop="2dp"
-                            android:gravity="center_horizontal"
-                            android:text="⌖"
-                            android:textColor="@color/primary"
-                            android:textSize="20sp" />
+                            android:contentDescription="Location Icon"
+                            android:src="@drawable/ic_location"
+                            app:tint="@color/brand_orange" />
 
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
                             android:layout_weight="1"
                             android:lineSpacingExtra="4dp"
                             android:text="Address - Applied Science Research &amp; Development Company, ASRDC"
@@ -537,17 +535,17 @@
                         android:gravity="center_vertical"
                         android:orientation="horizontal">
 
-                        <TextView
-                            android:layout_width="28dp"
-                            android:layout_height="wrap_content"
-                            android:gravity="center_horizontal"
-                            android:text="☎"
-                            android:textColor="@color/primary"
-                            android:textSize="18sp" />
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:contentDescription="Phone Icon"
+                            android:src="@drawable/ic_call"
+                            app:tint="@color/brand_orange" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
                             android:text="9284111845, 9561611845"
                             android:textColor="@color/text_primary"
                             android:textSize="14sp" />
